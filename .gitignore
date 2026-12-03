@@ -7,3 +7,6 @@ findings-maglev/
 findings-seam/
 maglev-log.jsonl
 seam-log.jsonl
+v2-passdiff-runs/
+findings-v2/
+v2-passdiff-log.jsonl
